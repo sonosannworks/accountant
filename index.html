@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>鈴木公認会計士・税理士事務所</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ヘッダー / ナビゲーション -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-ja">鈴木公認会計士・税理士事務所</span>
+        <span class="logo-en">Suzuki CPA & Tax Office</span>
+      </div>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">事務所について</a></li>
+          <li><a href="#services" class="nav-link">サービス・料金</a></li>
+          <li><a href="#profile" class="nav-link">プロフィール</a></li>
+          <li><a href="#flow" class="nav-link">契約の流れ</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">無料相談のお申し込み</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ヒーローセクション -->
+  <section class="hero" id="top">
+    <div class="hero-image-wrap">
+      <img src="image/top.png" alt="鈴木税理士事務所" class="hero-bg" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-sub">小規模事業者・個人事業主のための</p>
+      <h1 class="hero-title">
+        信頼と実績で、<br />あなたの事業を<br />支える税務・会計
+      </h1>
+      <p class="hero-lead">
+        確定申告から経営コンサルティング・創業支援まで、<br />
+        専門家としてワンストップでサポートいたします。
+      </p>
+      <a href="#contact" class="btn btn-hero">無料相談はこちら</a>
+    </div>
+    <div class="scroll-indicator">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- 安心ポイント帯 -->
+  <section class="trust-bar">
+    <div class="container">
+      <ul class="trust-list">
+        <li class="trust-item">
+          <span class="trust-icon">✓</span>
+          <span>初回相談無料</span>
+        </li>
+        <li class="trust-item">
+          <span class="trust-icon">✓</span>
+          <span>個人事業主・中小企業に特化</span>
+        </li>
+        <li class="trust-item">
+          <span class="trust-icon">✓</span>
+          <span>創業支援から経営まで一貫サポート</span>
+        </li>
+        <li class="trust-item">
+          <span class="trust-icon">✓</span>
+          <span>丁寧・迅速なレスポンス</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 事務所について -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-en">ABOUT</span>
+        <h2 class="section-title">事務所について</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h3 class="about-heading">
+            「数字の壁」を取り除き、<br />本業に集中できる環境を。
+          </h3>
+          <p>
+            独立・起業は、夢と同時に不安も伴うものです。
+            税務や会計に不慣れなまま事業を進め、後になって大きなリスクに気づく——そのような事態を防ぐことが、私たちの使命です。
+          </p>
+          <p>
+            鈴木公認会計士・税理士事務所は、30〜50代の個人事業主・中小企業経営者を中心に、
+            確定申告・経営コンサルティング・創業支援を一貫してサポートしてまいりました。
+          </p>
+          <p>
+            難解な専門用語を使わず、わかりやすい言葉でご説明します。
+            初めて顧問税理士をお探しの方も、どうぞお気軽にご相談ください。
+          </p>
+        </div>
+        <div class="about-image">
+          <img src="image/Tax advisor.png" alt="税理士 鈴木" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- サービス・料金 -->
+  <section class="services section bg-light" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-en">SERVICES</span>
+        <h2 class="section-title">サービス・料金</h2>
+        <div class="section-line"></div>
+        <p class="section-desc">事業規模や状況に応じて、最適なプランをご提案いたします。</p>
+      </div>
+
+      <div class="service-cards">
+
+        <div class="service-card">
+          <div class="service-card-img">
+            <img src="image/Tax return.png" alt="確定申告" />
+          </div>
+          <div class="service-card-body">
+            <h3 class="service-name">確定申告</h3>
+            <p class="service-desc">
+              個人事業主・フリーランスの方の確定申告を丁寧にサポート。
+              青色申告特別控除の最大活用から、各種控除の精査まで、
+              漏れのない申告で節税効果を最大化します。
+            </p>
+            <div class="service-price">
+              <span class="price-label">料金目安</span>
+              <span class="price-value">¥50,000〜</span>
+              <span class="price-note">（規模・内容により異なります）</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card-img">
+            <img src="image/Consulting.png" alt="経営コンサルティング" />
+          </div>
+          <div class="service-card-body">
+            <h3 class="service-name">経営コンサルティング</h3>
+            <p class="service-desc">
+              月次の試算表レビューから資金繰り改善・事業計画策定まで、
+              経営者の傍らでサポート。数字を根拠にした意思決定を支援し、
+              持続可能な経営基盤の構築をお手伝いします。
+            </p>
+            <div class="service-price">
+              <span class="price-label">月額顧問料</span>
+              <span class="price-value">¥30,000〜</span>
+              <span class="price-note">（売上規模・訪問頻度により異なります）</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card-img">
+            <img src="image/Start-up support.png" alt="創業支援" />
+          </div>
+          <div class="service-card-body">
+            <h3 class="service-name">創業支援</h3>
+            <p class="service-desc">
+              会社設立・開業届の手続きから、創業融資・補助金申請のサポートまで。
+              起業の第一歩をトータルでバックアップします。
+              青色申告承認申請など、初年度から有利な税務処理を実現します。
+            </p>
+            <div class="service-price">
+              <span class="price-label">料金</span>
+              <span class="price-value">ご相談の上</span>
+              <span class="price-note">（パッケージプランあり）</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 料金表 -->
+      <div class="fee-cta-wrap">
+        <a href="#contact" class="btn btn-outline">料金の詳細を相談する</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- プロフィール -->
+  <section class="profile section" id="profile">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-en">PROFILE</span>
+        <h2 class="section-title">プロフィール</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="profile-grid">
+        <div class="profile-image">
+          <img src="image/Portrait.jpg" alt="代表 鈴木" />
+          <div class="profile-name-card">
+            <p class="profile-name-ja">鈴木 ○○</p>
+            <p class="profile-name-title">公認会計士・税理士</p>
+          </div>
+        </div>
+        <div class="profile-text">
+          <h3 class="profile-heading">
+            「経営者の一番身近な相談相手」を目指して
+          </h3>
+          <p>
+            大学卒業後、大手監査法人にて上場企業の監査業務に従事。
+            その後、中堅税理士法人での経験を経て独立開業。
+            現在は小規模事業者・個人事業主を中心に、税務・会計のサポートを行っています。
+          </p>
+          <p>
+            大きな事務所では「担当者が変わる」「相談しにくい」といったお声をよく伺います。
+            当事務所では代表が一貫して担当し、顔の見える関係の中で、
+            長期的なパートナーとして寄り添うことを大切にしています。
+          </p>
+          <div class="profile-career">
+            <h4>経歴・資格</h4>
+            <ul>
+              <li>〇〇大学 経済学部 卒業</li>
+              <li>大手監査法人 監査部門 勤務（〇年）</li>
+              <li>税理士法人 勤務（〇年）</li>
+              <li>鈴木公認会計士・税理士事務所 開業</li>
+              <li>公認会計士・税理士 登録</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 契約の流れ -->
+  <section class="flow section bg-light" id="flow">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-en">FLOW</span>
+        <h2 class="section-title">契約の流れ</h2>
+        <div class="section-line"></div>
+        <p class="section-desc">お問い合わせから契約まで、安心してお任せください。</p>
+      </div>
+
+      <div class="flow-steps">
+        <div class="flow-step">
+          <div class="step-number">01</div>
+          <div class="step-body">
+            <h3 class="step-title">お問い合わせ</h3>
+            <p class="step-desc">
+              フォームまたはお電話にてお気軽にご連絡ください。
+              内容を確認後、担当者より2営業日以内にご返信いたします。
+            </p>
+          </div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">
+          <div class="step-number">02</div>
+          <div class="step-body">
+            <h3 class="step-title">無料相談（60分）</h3>
+            <p class="step-desc">
+              オンライン（Zoom等）または対面にてご状況をヒアリング。
+              必要なサービスや料金の目安をご提案いたします。
+            </p>
+          </div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">
+          <div class="step-number">03</div>
+          <div class="step-body">
+            <h3 class="step-title">お見積もり・ご提案</h3>
+            <p class="step-desc">
+              ご状況に合わせた最適なプランと料金をご提示。
+              内容にご納得いただけるまで丁寧にご説明します。
+            </p>
+          </div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">
+          <div class="step-number">04</div>
+          <div class="step-body">
+            <h3 class="step-title">ご契約・業務開始</h3>
+            <p class="step-desc">
+              契約書を締結後、速やかに業務を開始いたします。
+              ご不明点があればいつでもご相談ください。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flow-cta">
+        <p>まずはお気軽にご相談ください</p>
+        <a href="#contact" class="btn btn-primary">無料相談を申し込む</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 問い合わせフォーム -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-en">CONTACT</span>
+        <h2 class="section-title">お問い合わせ</h2>
+        <div class="section-line"></div>
+        <p class="section-desc">
+          初回相談（60分）は無料です。<br />
+          どうぞお気軽にお申し込みください。
+        </p>
+      </div>
+
+      <div class="contact-wrap">
+        <form class="contact-form" id="contactForm" novalidate>
+
+          <div class="form-group">
+            <label for="name" class="form-label">お名前 <span class="required">必須</span></label>
+            <input type="text" id="name" name="name" class="form-input" placeholder="山田 太郎" required />
+            <span class="form-error" id="name-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="company" class="form-label">会社名・屋号</label>
+            <input type="text" id="company" name="company" class="form-input" placeholder="〇〇株式会社" />
+          </div>
+
+          <div class="form-group">
+            <label for="email" class="form-label">メールアドレス <span class="required">必須</span></label>
+            <input type="email" id="email" name="email" class="form-input" placeholder="example@mail.com" required />
+            <span class="form-error" id="email-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="phone" class="form-label">電話番号</label>
+            <input type="tel" id="phone" name="phone" class="form-input" placeholder="090-0000-0000" />
+          </div>
+
+          <div class="form-group">
+            <label for="subject" class="form-label">ご相談内容 <span class="required">必須</span></label>
+            <select id="subject" name="subject" class="form-select" required>
+              <option value="">選択してください</option>
+              <option value="tax-return">確定申告について</option>
+              <option value="consulting">経営コンサルティングについて</option>
+              <option value="startup">創業支援について</option>
+              <option value="other">その他</option>
+            </select>
+            <span class="form-error" id="subject-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">メッセージ・ご質問 <span class="required">必須</span></label>
+            <textarea id="message" name="message" class="form-textarea" rows="6" placeholder="現在の状況やご相談内容をお書きください。" required></textarea>
+            <span class="form-error" id="message-error"></span>
+          </div>
+
+          <div class="form-group form-check-group">
+            <label class="form-check-label">
+              <input type="checkbox" id="privacy" name="privacy" required />
+              <span><a href="#" class="link-inline">プライバシーポリシー</a>に同意する</span>
+            </label>
+            <span class="form-error" id="privacy-error"></span>
+          </div>
+
+          <div class="form-submit">
+            <button type="submit" class="btn btn-primary btn-submit">送信する</button>
+          </div>
+
+        </form>
+
+        <div class="contact-info">
+          <h3>事務所情報</h3>
+          <dl class="info-list">
+            <dt>事務所名</dt>
+            <dd>鈴木公認会計士・税理士事務所</dd>
+            <dt>代表者</dt>
+            <dd>鈴木 ○○（公認会計士・税理士）</dd>
+            <dt>所在地</dt>
+            <dd>〒000-0000<br />東京都〇〇区〇〇〇〇</dd>
+            <dt>受付時間</dt>
+            <dd>平日 9:00〜18:00</dd>
+            <dt>定休日</dt>
+            <dd>土・日・祝日</dd>
+          </dl>
+        </div>
+      </div>
+
+      <!-- 送信完了メッセージ -->
+      <div class="form-success" id="formSuccess">
+        <div class="success-icon">✓</div>
+        <h3>送信が完了しました</h3>
+        <p>お問い合わせありがとうございます。<br />2営業日以内にご連絡いたします。</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <p class="footer-logo-ja">鈴木公認会計士・税理士事務所</p>
+          <p class="footer-logo-en">Suzuki CPA & Tax Office</p>
+        </div>
+        <nav class="footer-nav">
+          <ul>
+            <li><a href="#about">事務所について</a></li>
+            <li><a href="#services">サービス・料金</a></li>
+            <li><a href="#profile">プロフィール</a></li>
+            <li><a href="#flow">契約の流れ</a></li>
+            <li><a href="#contact">お問い合わせ</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2025 鈴木公認会計士・税理士事務所 All Rights Reserved.</p>
+        <a href="#" class="footer-privacy">プライバシーポリシー</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ページトップボタン -->
+  <button class="page-top" id="pageTop" aria-label="ページトップへ">▲</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
